@@ -1,0 +1,425 @@
+[
+  {
+    "id": "685603cedd2ad929c3a52b3e",
+    "name": "Alazka Music Studio",
+    "district": "Cibitung",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975669/caristudio/studios/studio-1750467534427-7015.jpg",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975655/caristudio/studios/studio-1750467534431-340.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975656/caristudio/studios/studio-1750467534434-8632.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975657/caristudio/studios/studio-1750467534436-7887.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975658/caristudio/studios/studio-1750467534438-145.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975660/caristudio/studios/studio-1750467534441-5255.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975660/caristudio/studios/studio-1750467534443-2780.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975661/caristudio/studios/studio-1750467534445-2869.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975662/caristudio/studios/studio-1750467534448-618.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975663/caristudio/studios/studio-1750467534450-7671.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975664/caristudio/studios/studio-1750467534452-1342.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975665/caristudio/studios/studio-1750467534454-5714.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975666/caristudio/studios/studio-1750467534456-3159.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975667/caristudio/studios/studio-1750467534459-8673.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975668/caristudio/studios/studio-1750467534463-289.jpg"
+    ],
+    "description": "Studio daerah Cibitung yang keren dan Buka selama 24 Jam",
+    "address": "Jl. Bosih Raya Blok F.2 No.3, Wanasari, Kec. Cibitung, Kabupaten Bekasi, Jawa Barat 17520",
+    "phone": "0877-4149-8336",
+    "price": 50000,
+    "hours": "00:00 – 23:59",
+    "location": {
+      "lat": -6.253713003996525,
+      "lng": 107.0855655848108
+    }
+  },
+  {
+    "id": "685139465500b6f36a24e4ff",
+    "name": "JSN Studio",
+    "district": "Bekasi Timur",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975629/caristudio/studios/studio-1750467875074-269.webp",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975617/caristudio/studios/studio-1750467875053-5924.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975618/caristudio/studios/studio-1750467875055-9394.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975619/caristudio/studios/studio-1750467875058-4414.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975620/caristudio/studios/studio-1750467875059-4061.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975621/caristudio/studios/studio-1750467875061-127.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975621/caristudio/studios/studio-1750467875063-2911.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975623/caristudio/studios/studio-1750467875065-9057.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975624/caristudio/studios/studio-1750467875066-8042.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975625/caristudio/studios/studio-1750467875068-4933.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975626/caristudio/studios/studio-1750467875069-7614.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975627/caristudio/studios/studio-1750467875071-7889.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975628/caristudio/studios/studio-1750467875073-4780.jpg"
+    ],
+    "description": "Studio daerah Bekasi Timur yang keren.",
+    "address": "Perumahan Jl. Ciamis No.433, RT.006/RW.009, Duren Jaya, Kec. Bekasi Timur, Kota Bekasi, Jawa Barat 17111",
+    "phone": "0882-2487-7400",
+    "price": 65000,
+    "hours": "10:00 – 23:00",
+    "location": {
+      "lat": -6.237743699813045,
+      "lng": 107.02304994812503
+    }
+  },
+  {
+    "id": "6852831dd37c4638354d644a",
+    "name": "Kampung Studio Music: Studio 2",
+    "district": "Tambun Selatan",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975641/caristudio/studios/studio-1750468195867-9298.webp",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975630/caristudio/studios/studio-1750468195844-723.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975631/caristudio/studios/studio-1750468195845-6049.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975632/caristudio/studios/studio-1750468195847-9880.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975633/caristudio/studios/studio-1750468195850-922.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975634/caristudio/studios/studio-1750468195857-5213.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975635/caristudio/studios/studio-1750468195858-2931.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975636/caristudio/studios/studio-1750468195859-1947.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975637/caristudio/studios/studio-1750468195860-545.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975638/caristudio/studios/studio-1750468195862-6774.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975639/caristudio/studios/studio-1750468195864-2466.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975640/caristudio/studios/studio-1750468195866-134.jpg"
+    ],
+    "description": "Studio daerah Tambun Selatan yang keren.",
+    "address": "Jl. Setia Darma 3, Setiadarma, Kec. Tambun Selatan, Kabupaten Bekasi, Jawa Barat 17510",
+    "phone": "0895-3381-12656",
+    "price": 80000,
+    "hours": "08:00 – 00:00",
+    "location": {
+      "lat": -6.268166358857358,
+      "lng": 107.04437642579383
+    }
+  },
+  {
+    "id": "6857bdfff7d77ce51141f6de",
+    "name": "D'play Music Studio",
+    "district": "Bekasi Selatan",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975696/caristudio/studios/studio-1750580735401-4744.png",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975691/caristudio/studios/studio-1750580735404-885.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975692/caristudio/studios/studio-1750580735413-154.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975693/caristudio/studios/studio-1750580735416-14.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975694/caristudio/studios/studio-1750580735419-7427.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975695/caristudio/studios/studio-1750580735423-1319.png"
+    ],
+    "description": "Studio daerah Bekasi Selatan yang keren.",
+    "address": "Jl. Pulo Ribung raya. Blok Ae No.3a, RT.011/RW.013, Pekayon Jaya, Kec. Bekasi Selatan, Kota Bekasi, Jawa Barat 17147",
+    "phone": "0878-8800-7321",
+    "price": 60000,
+    "hours": "10:00 – 23:00",
+    "location": {
+      "lat": -6.266777840255152,
+      "lng": 106.97329816962231
+    }
+  },
+  {
+    "id": "6857d5e3f7d77ce51141f745",
+    "name": "San-Paulo Studio Music",
+    "district": "Bekasi Selatan",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975731/caristudio/studios/studio-1750586851930-7790.png",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975723/caristudio/studios/studio-1750586851941-2403.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975724/caristudio/studios/studio-1750586851944-6652.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975725/caristudio/studios/studio-1750586851947-4785.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975726/caristudio/studios/studio-1750586851950-5388.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975727/caristudio/studios/studio-1750586851952-2628.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975728/caristudio/studios/studio-1750586851955-3164.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975729/caristudio/studios/studio-1750586851959-908.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975730/caristudio/studios/studio-1750586851962-8797.png"
+    ],
+    "description": "Studio musik daerah Bekasi Selatan yang keren.",
+    "address": "Jl. Kemakmuran No.5, RT.001/RW.006, Marga Jaya, Kec. Bekasi Selatan, Kota Bekasi, Jawa Barat 17141",
+    "phone": "0822-6042-9239",
+    "price": 75000,
+    "hours": "10:00 – 22:00",
+    "location": {
+      "lat": -6.236263992260303,
+      "lng": 106.99697280440598
+    }
+  },
+  {
+    "id": "68501611c9035617f4abf919",
+    "name": "Studio Musik 80",
+    "district": "Tambun Selatan",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975597/caristudio/studios/studio-1750468715516-7872.webp",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975586/caristudio/studios/studio-1750468715497-7672.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975587/caristudio/studios/studio-1750468715500-8026.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975588/caristudio/studios/studio-1750468715502-5313.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975589/caristudio/studios/studio-1750468715503-8310.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975590/caristudio/studios/studio-1750468715505-1203.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975591/caristudio/studios/studio-1750468715507-3142.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975592/caristudio/studios/studio-1750468715508-7160.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975593/caristudio/studios/studio-1750468715509-5920.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975594/caristudio/studios/studio-1750468715511-3613.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975595/caristudio/studios/studio-1750468715512-2660.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975596/caristudio/studios/studio-1750468715514-9482.jpg"
+    ],
+    "description": "Studio daerah Tambun Selatan yang keren",
+    "address": "Perum Bekasi Griya Pratama Blok B7/10 RT 01/033, Kec. Tambun Selatan, Kabupaten Bekasi, Jawa Barat 17510",
+    "phone": "0877-8099-5870",
+    "price": 60000,
+    "hours": "11:00 – 23:00",
+    "location": {
+      "lat": -6.2259822454346745,
+      "lng": 107.08631620598936
+    }
+  },
+  {
+    "id": "6857a9a1f7d77ce51141f683",
+    "name": "Sweetspot Music Studio",
+    "district": "Bekasi Selatan",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975683/caristudio/studios/studio-1750575521552-1213.png",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975670/caristudio/studios/studio-1750575521558-645.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975671/caristudio/studios/studio-1750575521560-772.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975672/caristudio/studios/studio-1750575521563-3110.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975673/caristudio/studios/studio-1750575521567-8702.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975674/caristudio/studios/studio-1750575521585-511.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975675/caristudio/studios/studio-1750575521587-1239.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975676/caristudio/studios/studio-1750575521589-359.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975677/caristudio/studios/studio-1750575521592-1299.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975678/caristudio/studios/studio-1750575521595-7844.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975679/caristudio/studios/studio-1750575521598-1872.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975680/caristudio/studios/studio-1750575521600-4173.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975681/caristudio/studios/studio-1750575521602-5339.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975682/caristudio/studios/studio-1750575521604-4785.png"
+    ],
+    "description": "Studio daerah Bekasi Selatan yang keren.",
+    "address": "Jl. Nakula 3D No.98, RT.02/RW.09, Jaka Setia, Kec. Bekasi Selatan, Kota Bekasi, Jawa Barat 17147",
+    "phone": "0821-2284-4469",
+    "price": 75000,
+    "hours": "09:00 – 00:00",
+    "location": {
+      "lat": -6.259046509822394,
+      "lng": 106.96430199841167
+    }
+  },
+  {
+    "id": "6852845bd37c4638354d6454",
+    "name": "Ray Music Studio",
+    "district": "Bekasi Selatan",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975655/caristudio/studios/studio-1750468485600-6273.webp",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975642/caristudio/studios/studio-1750468485573-9811.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975643/caristudio/studios/studio-1750468485574-961.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975644/caristudio/studios/studio-1750468485584-1182.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975645/caristudio/studios/studio-1750468485586-7800.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975646/caristudio/studios/studio-1750468485587-7148.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975647/caristudio/studios/studio-1750468485588-4465.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975648/caristudio/studios/studio-1750468485590-1744.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975649/caristudio/studios/studio-1750468485592-5152.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975650/caristudio/studios/studio-1750468485593-5384.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975651/caristudio/studios/studio-1750468485594-468.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975652/caristudio/studios/studio-1750468485596-4798.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975653/caristudio/studios/studio-1750468485597-1512.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975654/caristudio/studios/studio-1750468485599-9323.jpg"
+    ],
+    "description": "Studio daerah Bekasi Selatan yang keren.",
+    "address": "Jl. Boulevard Grand Galaxy City Blok RGB No. 11A, Kec. Bekasi Selatan, Kota Bekasi, Jawa Barat 17147",
+    "phone": "0858-6395-2726",
+    "price": 60000,
+    "hours": "10:00 – 00:00",
+    "location": {
+      "lat": -6.278111915453331,
+      "lng": 106.97434044606837
+    }
+  },
+  {
+    "id": "68502273c9035617f4abf9b6",
+    "name": "Benji Studio",
+    "district": "Rawalumbu",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975616/caristudio/studios/studio-1750467704355-2524.webp",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975605/caristudio/studios/studio-1750467704337-7483.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975606/caristudio/studios/studio-1750467704339-8682.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975607/caristudio/studios/studio-1750467704342-742.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975608/caristudio/studios/studio-1750467704344-8033.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975609/caristudio/studios/studio-1750467704346-8406.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975610/caristudio/studios/studio-1750467704348-3292.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975611/caristudio/studios/studio-1750467704350-1624.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975613/caristudio/studios/studio-1750467704352-761.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975615/caristudio/studios/studio-1750467704353-6074.jpg"
+    ],
+    "description": "Studio daerah Rawalumbu yang keren.",
+    "address": "Jl. Dasa Darma Blok 6 No.37, RT.002/RW.007, Pengasinan, Kec. Rawalumbu, Kota Bekasi, Jawa Barat 17115",
+    "phone": "0851-3335-4844",
+    "price": 70000,
+    "hours": "12:00 – 23:00",
+    "location": {
+      "lat": -6.275957664700761,
+      "lng": 107.00004802036966
+    }
+  },
+  {
+    "id": "6857d071f7d77ce51141f727",
+    "name": "Jupiter Studio",
+    "district": "Bekasi Utara",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975722/caristudio/studios/studio-1750585457799-6087.png",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975715/caristudio/studios/studio-1750585457810-7335.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975716/caristudio/studios/studio-1750585457814-3371.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975717/caristudio/studios/studio-1750585457820-2513.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975718/caristudio/studios/studio-1750585457826-3164.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975718/caristudio/studios/studio-1750585457829-3030.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975720/caristudio/studios/studio-1750585457836-1693.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975721/caristudio/studios/studio-1750585457839-3906.png"
+    ],
+    "description": "Studio daerah Bekasi Utara yang keren dan studio ini mengadakan diskon setiap bulannya.",
+    "address": "Bintang Metropol, Jl. Jupiter VI No.14 blok a7, RT.004/RW.013, Perwira, Kec. Bekasi Utara, Kota Bekasi, Jawa Barat 17122",
+    "phone": "0878-1000-6226",
+    "price": 60000,
+    "hours": "08:00 – 00:00",
+    "location": {
+      "lat": -6.214331173050045,
+      "lng": 107.00534115528316
+    }
+  },
+  {
+    "id": "6857c183f7d77ce51141f6fc",
+    "name": "DS Studio Musik",
+    "district": "Bekasi Timur",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975706/caristudio/studios/studio-1750581635015-5222.png",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975697/caristudio/studios/studio-1750581635029-2998.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975698/caristudio/studios/studio-1750581635033-5319.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975699/caristudio/studios/studio-1750581635036-2812.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975700/caristudio/studios/studio-1750581635039-7000.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975701/caristudio/studios/studio-1750581635041-5986.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975702/caristudio/studios/studio-1750581635048-1345.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975703/caristudio/studios/studio-1750581635051-398.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975704/caristudio/studios/studio-1750581635055-5475.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975705/caristudio/studios/studio-1750581635058-6123.png"
+    ],
+    "description": "Studio daerah Bekasi Timur yang keren.",
+    "address": "Jl. Dewi Sartika No.45, RT.004/RW.006, Margahayu, Kec. Bekasi Timur, Kota Bekasi, Jawa Barat 17112",
+    "phone": "0857-7484-2278",
+    "price": 95000,
+    "hours": "10:00 – 00:00",
+    "location": {
+      "lat": -6.2495900480409805,
+      "lng": 107.00679709430847
+    }
+  },
+  {
+    "id": "6857db65f7d77ce51141f753",
+    "name": "Stick Studio",
+    "district": "Bekasi Selatan",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975744/caristudio/studios/studio-1750588261463-3487.jpg",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975732/caristudio/studios/studio-1750588261464-5152.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975733/caristudio/studios/studio-1750588261466-3549.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975734/caristudio/studios/studio-1750588261471-9595.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975735/caristudio/studios/studio-1750588261472-614.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975736/caristudio/studios/studio-1750588261472-1783.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975737/caristudio/studios/studio-1750588261473-5221.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975738/caristudio/studios/studio-1750588261474-3224.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975739/caristudio/studios/studio-1750588261474-245.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975740/caristudio/studios/studio-1750588261474-5698.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975741/caristudio/studios/studio-1750588261475-6112.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975742/caristudio/studios/studio-1750588261476-6576.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975743/caristudio/studios/studio-1750588261476-7402.jpg"
+    ],
+    "description": "Studio Recording & Rental di daerah Bekasi Selatan yang keren.\r\nSewa Studio:\r\n10.00 - 17.00 = Rp 50.000 \r\n17.00 - 00.00 = Rp 60.000 \r\nStudio Recording\r\n- 1 Shift atau 5 jam =  Rp 600.000 \r\n- Mixing + Mastering per lagu = Rp 600.000 \r\n- Cover lagu = Rp 300.000 per lagu",
+    "address": "Jl. Pulo Sirih Timur 3 Blok CB No.23, Pekayon Jaya, Kec. Bekasi Selatan, Kota Bekasi, Jawa Barat 17148",
+    "phone": "0813-8987-7779",
+    "price": 50000,
+    "hours": "10:00 – 00:00",
+    "location": {
+      "lat": -6.264459665315034,
+      "lng": 106.97455509762109
+    }
+  },
+  {
+    "id": "6857cc6af7d77ce51141f712",
+    "name": "Gybson Music Studio",
+    "district": "Bekasi Utara",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975707/caristudio/studios/studio-1750584426497-1140.png",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975707/caristudio/studios/studio-1750584426497-1140.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975708/caristudio/studios/studio-1750584426499-3331.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975709/caristudio/studios/studio-1750584426500-4706.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975710/caristudio/studios/studio-1750584426503-3608.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975711/caristudio/studios/studio-1750584426505-3426.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975712/caristudio/studios/studio-1750584426507-5622.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975714/caristudio/studios/studio-1750584426510-5405.png"
+    ],
+    "description": "Studio daerah Bekasi Utara yang keren dengan harga rental yang unik.\r\n1 jam = 80.000\r\n2 jam = 130.000\r\n3 jam = 170.000",
+    "address": "Apartemen Urbano, Jl. Pintu Air GF 07, Marga Mulya, Kec. Bekasi Utara, Kota Bekasi, Jawa Barat 17142",
+    "phone": "0896-6098-8088",
+    "price": 80000,
+    "hours": "10:00 – 23:00",
+    "location": {
+      "lat": -6.234438980344391,
+      "lng": 106.99795063758759
+    }
+  },
+  {
+    "id": "68501b5ec9035617f4abf940",
+    "name": "Kampung Studio Music: Studio 1",
+    "district": "Tambun Selatan",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975604/caristudio/studios/studio-1750468123985-5093.webp",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975598/caristudio/studios/studio-1750468123976-9798.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975599/caristudio/studios/studio-1750468123978-3896.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975600/caristudio/studios/studio-1750468123979-8068.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975601/caristudio/studios/studio-1750468123980-4613.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975602/caristudio/studios/studio-1750468123982-7149.jpg",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975603/caristudio/studios/studio-1750468123983-3713.jpg"
+    ],
+    "description": "Studio daerah Tambun Selatan yang keren.",
+    "address": "Jl. Setia Darma 3, Setiadarma, Kec. Tambun Selatan, Kabupaten Bekasi, Jawa Barat 17510",
+    "phone": "0895-3381-12656",
+    "price": 60000,
+    "hours": "08:00 – 03:00",
+    "location": {
+      "lat": -6.268437810225703,
+      "lng": 107.04430048828408
+    }
+  },
+  {
+    "id": "6857b1f4f7d77ce51141f6b2",
+    "name": "VM Studio & Kedai",
+    "district": "Bekasi Timur",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975690/caristudio/studios/studio-1750577652357-3387.png",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975683/caristudio/studios/studio-1750577652367-7004.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975684/caristudio/studios/studio-1750577652371-2117.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975685/caristudio/studios/studio-1750577652375-7097.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975686/caristudio/studios/studio-1750577652379-1531.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975687/caristudio/studios/studio-1750577652382-2753.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975688/caristudio/studios/studio-1750577652384-4905.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975689/caristudio/studios/studio-1750577652390-4325.png"
+    ],
+    "description": "Studio daerah Bekasi Timur yang keren.",
+    "address": "Jl. Irigasi Baru No.22, Bekasi Jaya, Kec. Bekasi Timur, Kota Bekasi, Jawa Barat 17112",
+    "phone": "0852-5750-0080",
+    "price": 60000,
+    "hours": "09:00 – 00:00",
+    "location": {
+      "lat": -6.233588572123172,
+      "lng": 107.01300531166909
+    }
+  },
+  {
+    "id": "6857e40df7d77ce51141f767",
+    "name": "Teman Main Musik",
+    "district": "Bekasi Timur",
+    "cover": "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975752/caristudio/studios/studio-1750590477759-4321.png",
+    "photos": [
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975745/caristudio/studios/studio-1750590477768-5652.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975746/caristudio/studios/studio-1750590477772-1904.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975747/caristudio/studios/studio-1750590477775-3777.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975748/caristudio/studios/studio-1750590477778-2854.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975749/caristudio/studios/studio-1750590477782-4661.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975750/caristudio/studios/studio-1750590477785-6827.png",
+      "https://res.cloudinary.com/oeoov1mk/image/upload/f_auto,q_auto,w_1200/v1796975751/caristudio/studios/studio-1750590477788-4135.png"
+    ],
+    "description": "Studio elegan di daerah Bekasi Timur.\r\nSewa studio:\r\n- Rp 300.000 per 2 jam\r\nRekaman Studio:\r\n- Rp 450.000 per 3 jam\r\n- Rp 800.000 untuk 6 jam.\r\nUntuk menggunakan Professional Pro Tools seharga Rp 1.250.000",
+    "address": "Jl. Mayor Madmuin Hasibuan No.12, RT.005/RW.008, Margahayu, Kec. Bekasi Timur, Kota Bekasi, Jawa Barat 17113",
+    "phone": "0857-7111-1138",
+    "price": 150000,
+    "hours": "09:00 – 00:00",
+    "location": {
+      "lat": -6.2543588486642365,
+      "lng": 107.00384334249084
+    }
+  }
+]
