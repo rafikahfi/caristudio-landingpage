@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { APP_URL, DEMO_STUDIO, formatRupiah } from "../data/landingData";
+import { APP_URL, DEMO_STUDIO, formatRupiah, getStudioDetailUrl } from "../data/landingData";
 import {
   DISPLAY_TITLE,
   MOTION_ARROW,
@@ -32,11 +32,11 @@ export default function HeroSection({ intro }: HeroSectionProps) {
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-36 -right-42 -z-10 size-[550px] rounded-full border border-[#f2d7d4] before:absolute before:inset-6 before:rounded-full before:border before:border-[#f2d7d4] after:absolute after:inset-12 after:rounded-full after:border after:border-[#f2d7d4]"
+        className="pointer-events-none absolute -top-36 -right-42 -z-10 size-137.5 rounded-full border border-[#f2d7d4] before:absolute before:inset-6 before:rounded-full before:border before:border-[#f2d7d4] after:absolute after:inset-12 after:rounded-full after:border after:border-[#f2d7d4]"
       />
 
       <div
-        className={`${WIDE_CONTAINER} grid items-center gap-9 pt-12 pb-10 sm:pt-16 sm:pb-14 lg:grid-cols-[1.03fr_1fr] lg:gap-14 lg:pt-[76px] lg:pb-[70px]`}
+        className={`${WIDE_CONTAINER} grid items-center gap-9 pt-12 pb-10 sm:pt-16 sm:pb-14 lg:grid-cols-[1.03fr_1fr] lg:gap-14 lg:pt-19 lg:pb-17.5`}
       >
         <div>
           <p
@@ -59,18 +59,18 @@ export default function HeroSection({ intro }: HeroSectionProps) {
 
           <p
             style={timing(0.18)}
-            className="mt-5 max-w-[475px] text-base leading-[1.75] text-muted sm:text-[17px] motion-safe:animate-rise"
+            className="mt-5 max-w-118.75 text-base leading-[1.75] text-muted sm:text-[17px] motion-safe:animate-rise"
           >
             Jelajahi studio latihan dan rekaman di berbagai kecamatan Bekasi. Cek harga per jam, fasilitas, dan lokasi
             sebelum pesan, semuanya dalam satu tempat.
           </p>
 
           <div style={timing(0.27)} className="mt-7 flex flex-wrap gap-3 motion-safe:animate-rise">
-            <a href={APP_URL} className={`${PRIMARY_CTA} min-h-[50px] sm:px-6`}>
+            <a href={APP_URL} className={`${PRIMARY_CTA} min-h-12.5 sm:px-6`}>
               Jelajahi CariStudio
               <StudioIcon name="arrow" className={MOTION_ARROW} />
             </a>
-            <a href="#cara-kerja" className={`${SECONDARY_CTA} min-h-[50px] sm:px-6`}>
+            <a href="#cara-kerja" className={`${SECONDARY_CTA} min-h-12.5 sm:px-6`}>
               Lihat Cara Kerjanya
               <StudioIcon name="downArrow" size={16} />
             </a>
@@ -100,15 +100,17 @@ export default function HeroSection({ intro }: HeroSectionProps) {
             </div>
 
             <a
-              href="#studio"
+              href={getStudioDetailUrl(DEMO_STUDIO)}
               className="absolute inset-x-3 -bottom-5 flex min-h-20 items-center gap-3 rounded-[20px] border border-[#f1e4e1] bg-white p-3 shadow-[0_12px_35px_-14px_#2f171958] transition motion-safe:hover:-translate-y-1 sm:inset-x-5 sm:gap-4 sm:p-4 sm:motion-safe:cs-float-card"
             >
               <span className="grid size-10 shrink-0 place-items-center rounded-[13px] bg-blush text-brand sm:size-12">
                 <StudioIcon name="note" size={21} />
               </span>
-              <span className="min-w-0 flex-1">
-                <span className={`${DISPLAY_TITLE} block truncate text-base sm:text-lg`}>{DEMO_STUDIO.name}</span>
-                <span className="mt-1 block text-sm font-semibold text-muted">
+              <span className="min-w-0 flex-1 py-0.5">
+                <span className={`${DISPLAY_TITLE} block truncate pb-0.5 text-base leading-tight sm:text-lg`}>
+                  {DEMO_STUDIO.name}
+                </span>
+                <span className="mt-0.5 block text-sm font-semibold leading-[1.35] text-muted">
                   {formatRupiah(DEMO_STUDIO.price)} / jam{" "}
                   <span className="hidden xl:inline">· {DEMO_STUDIO.district}</span>
                 </span>
