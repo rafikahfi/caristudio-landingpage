@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { DEMO_STUDIO, formatRupiah, getStudioDetailUrl, HOW_IT_WORKS_STEPS } from "../data/landingData";
+import { DEMO_STUDIO, formatRupiah, HOW_IT_WORKS_STEPS } from "../data/landingData";
 import Reveal from "./Reveal";
 import {
   DISPLAY_TITLE,
@@ -13,14 +13,13 @@ import {
   WIDE_CONTAINER,
 } from "./StudioUiPrimitives";
 
+const STATIC_CTA =
+  "pointer-events-none select-none hover:translate-y-0 hover:bg-inherit hover:text-inherit hover:border-inherit";
+
 export default function HowItWorksSection() {
   const [activeStep, setActiveStep] = useState(0);
   const [startTime, setStartTime] = useState("19:00");
   const [durationHours, setDurationHours] = useState(2);
-
-  const mapQuery = DEMO_STUDIO.location
-    ? `${DEMO_STUDIO.location.lat},${DEMO_STUDIO.location.lng}`
-    : `${DEMO_STUDIO.name}, ${DEMO_STUDIO.district}`;
 
   const currentStep = HOW_IT_WORKS_STEPS[activeStep] ?? HOW_IT_WORKS_STEPS[0];
 
@@ -112,10 +111,10 @@ export default function HowItWorksSection() {
 
             <div className={`cs-step-panel ${activeStep === 0 ? "is-open" : ""}`}>
               <div className="cs-step-panel-inner">
-                <a href="#studio" className={`${SECONDARY_CTA} w-full`}>
+                <span className={`${SECONDARY_CTA} ${STATIC_CTA} w-full`}>
                   <StudioIcon name="search" size={16} />
                   Coba filter kecamatan
-                </a>
+                </span>
               </div>
             </div>
 
@@ -135,15 +134,10 @@ export default function HowItWorksSection() {
               <div className="cs-step-panel-inner">
                 <div className="rounded-xl bg-blush p-3">
                   <p className="mb-2 text-sm leading-5 text-muted">{DEMO_STUDIO.address}</p>
-                  <a
-                    href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}`}
-                    target="_blank"
-                    rel="noreferrer"
-                    className={`${SECONDARY_CTA} w-full`}
-                  >
+                  <span className={`${SECONDARY_CTA} ${STATIC_CTA} w-full`}>
                     <StudioIcon name="map" size={16} />
                     Lihat Peta
-                  </a>
+                  </span>
                 </div>
               </div>
             </div>
@@ -179,10 +173,10 @@ export default function HowItWorksSection() {
                   <p className="mt-2 text-sm text-muted" role="status">
                     {startTime ? `${startTime} WIB · ` : ""}Estimasi {formatRupiah(DEMO_STUDIO.price * durationHours)}
                   </p>
-                  <a href={getStudioDetailUrl(DEMO_STUDIO)} className={`${PRIMARY_CTA} mt-2 w-full`}>
+                  <span className={`${PRIMARY_CTA} ${STATIC_CTA} mt-2 w-full`}>
                     Pesan di CariStudio
                     <StudioIcon name="corner" size={15} />
-                  </a>
+                  </span>
                 </div>
               </div>
             </div>
