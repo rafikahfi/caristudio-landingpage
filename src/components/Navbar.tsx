@@ -1,6 +1,6 @@
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { APP_URL, NAV_LINKS } from "../data/landingData";
-import { BrandMark, MOTION_ARROW, PRIMARY_CTA, StudioIcon, WIDE_CONTAINER } from "./StudioUiPrimitives";
+import { BrandMark, MOTION_ARROW, StudioIcon, WIDE_CONTAINER } from "./StudioUiPrimitives";
 
 interface NavbarProps {
   routeKey: string;
@@ -19,14 +19,16 @@ async function copyCurrentUrl(text: string): Promise<boolean> {
 export default function Navbar({ routeKey, intro }: NavbarProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [shareStatus, setShareStatus] = useState("");
+  const [prevRouteKey, setPrevRouteKey] = useState(routeKey);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const menuTriggerRef = useRef<HTMLButtonElement>(null);
   const shareTriggerRef = useRef<HTMLButtonElement>(null);
 
-  useEffect(() => {
+  if (routeKey !== prevRouteKey) {
+    setPrevRouteKey(routeKey);
     setMenuOpen(false);
     setShareStatus("");
-  }, [routeKey]);
+  }
 
   const handleShare = async () => {
     setMenuOpen(false);
@@ -70,13 +72,17 @@ export default function Navbar({ routeKey, intro }: NavbarProps) {
             type="button"
             onClick={handleShare}
             aria-label="Bagikan halaman"
-            className="grid size-11 place-items-center rounded-full border border-line text-muted transition hover:border-brand hover:text-brand"
+            className="grid size-11 shrink-0 place-items-center rounded-full border border-line text-muted transition hover:border-brand hover:text-brand"
           >
             <StudioIcon name="share" size={17} />
           </button>
 
-          <a href={APP_URL} className={`${PRIMARY_CTA} hidden sm:inline-flex`}>
-            Buka CariStudio
+          <a
+            href={APP_URL}
+            aria-label="Buka CariStudio"
+            className="group inline-flex size-11 shrink-0 items-center justify-center rounded-full bg-brand text-white transition duration-200 hover:bg-[#a62031] motion-safe:hover:-translate-y-0.5 sm:h-11 sm:w-auto sm:gap-2.5 sm:px-5 sm:text-sm sm:font-bold"
+          >
+            <span className="hidden sm:inline">Buka CariStudio</span>
             <StudioIcon name="corner" size={16} className={MOTION_ARROW} />
           </a>
 
@@ -93,33 +99,38 @@ export default function Navbar({ routeKey, intro }: NavbarProps) {
           </button>
         </div>
 
-        <nav
-          id="menu-mobile"
-          hidden={!menuOpen}
-          aria-label="Navigasi seluler"
-          onKeyDown={(event) => {
-            if (event.key === "Escape") {
-              setMenuOpen(false);
-              menuTriggerRef.current?.focus();
-            }
-          }}
-          className="absolute inset-x-5 top-[calc(100%+8px)] space-y-1 rounded-2xl border border-line bg-white p-2 shadow-xl lg:hidden [&>a]:flex"
-        >
-          {NAV_LINKS.map((item) => (
+        {menuOpen && (
+          <nav
+            id="menu-mobile"
+            aria-label="Navigasi seluler"
+            onKeyDown={(event) => {
+              if (event.key === "Escape") {
+                setMenuOpen(false);
+                menuTriggerRef.current?.focus();
+              }
+            }}
+            className="cs-mobile-menu is-open absolute inset-x-5 top-[calc(100%+8px)] space-y-1 rounded-2xl border border-line bg-white p-2 shadow-xl lg:hidden [&>a]:flex"
+          >
+            {NAV_LINKS.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                onClick={() => setMenuOpen(false)}
+                className="inline-flex min-h-11 items-center rounded-xl px-3.5 text-sm font-bold text-muted transition hover:bg-[#faf6f6] hover:text-brand"
+              >
+                {item.label}
+              </a>
+            ))}
             <a
-              key={item.href}
-              href={item.href}
+              href={APP_URL}
               onClick={() => setMenuOpen(false)}
-              className="inline-flex min-h-11 items-center rounded-xl px-3.5 text-sm font-bold text-muted transition hover:bg-[#faf6f6] hover:text-brand"
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-brand px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[#a62031]"
             >
-              {item.label}
+              Buka CariStudio
+              <StudioIcon name="corner" size={16} />
             </a>
-          ))}
-          <a href={APP_URL} className={PRIMARY_CTA}>
-            Buka CariStudio
-            <StudioIcon name="corner" size={16} />
-          </a>
-        </nav>
+          </nav>
+        )}
       </div>
 
       <dialog
