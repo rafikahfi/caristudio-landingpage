@@ -46,7 +46,7 @@ export default function Navbar({ routeKey, intro }: NavbarProps) {
   return (
     <header className="sticky top-0 z-30 border-b border-line/80 bg-white/95 backdrop-blur-md">
       <div
-        className={`${WIDE_CONTAINER} relative flex h-[72px] items-center justify-between gap-2 lg:grid lg:grid-cols-[1fr_auto_1fr] ${
+        className={`${WIDE_CONTAINER} relative flex h-18 items-center justify-between gap-2 lg:grid lg:grid-cols-[1fr_auto_1fr] ${
           intro ? "motion-safe:cs-nav-enter" : ""
         }`}
       >
@@ -140,7 +140,7 @@ export default function Navbar({ routeKey, intro }: NavbarProps) {
           setShareStatus("");
           shareTriggerRef.current?.focus();
         }}
-        className="m-auto w-[min(92vw,440px)] rounded-[24px] border border-line bg-white p-6 text-ink shadow-xl backdrop:bg-black/45"
+        className="m-auto w-[min(92vw,440px)] rounded-3xl border border-line bg-white p-6 text-ink shadow-xl backdrop:bg-black/45"
       >
         <form method="dialog" className="flex items-center justify-between gap-2">
           <h2 id="share-title" className="font-display text-2xl font-extrabold tracking-[-0.04em]">

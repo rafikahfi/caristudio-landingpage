@@ -14,7 +14,7 @@ export default function Footer() {
         <div className="grid gap-x-8 gap-y-6 py-9 sm:grid-cols-[minmax(0,1.5fr)_1fr_1fr] sm:py-12">
           <Reveal>
             <BrandMark />
-            <p className="mt-2 max-w-[350px] text-sm leading-6 text-muted">
+            <p className="mt-2 max-w-87.5 text-sm leading-6 text-muted">
               CariStudio membantu musisi dan band menemukan ruang latihan dan rekaman di Bekasi dan sekitarnya.
             </p>
             <p className="mt-3 text-sm font-extrabold text-brand">Temukan. Berkarya. Bermusik.</p>

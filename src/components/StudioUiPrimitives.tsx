@@ -70,12 +70,12 @@ export function StudioIcon({
 
 export function Equalizer({ animated = false }: { animated?: boolean }) {
   return (
-    <span aria-hidden="true" className="inline-flex h-5 items-center gap-[3px]">
+    <span aria-hidden="true" className="inline-flex h-5 items-center gap-0.75">
       {[8, 14, 20, 12, 7].map((height, index) => (
         <i
           key={index}
           style={{ height, animationDelay: `${index * -105}ms` }}
-          className={`w-[2px] rounded-full bg-current ${animated ? "motion-safe:group-hover:animate-beat" : ""}`}
+          className={`w-0.5 rounded-full bg-current ${animated ? "motion-safe:group-hover:animate-beat" : ""}`}
         />
       ))}
     </span>
@@ -139,7 +139,7 @@ export function DecorativeRings({ className = "" }: { className?: string }) {
   return (
     <div
       aria-hidden="true"
-      className={`pointer-events-none absolute size-[480px] rounded-full border border-white/20 before:absolute before:inset-9 before:rounded-full before:border before:border-white/20 after:absolute after:inset-17 after:rounded-full after:border after:border-white/20 ${className}`}
+      className={`pointer-events-none absolute size-120 rounded-full border border-white/20 before:absolute before:inset-9 before:rounded-full before:border before:border-white/20 after:absolute after:inset-17 after:rounded-full after:border after:border-white/20 ${className}`}
     />
   );
 }

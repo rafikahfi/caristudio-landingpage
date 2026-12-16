@@ -26,7 +26,7 @@ export default function HowItWorksSection() {
 
   return (
     <section id="cara-kerja" aria-labelledby="how-title" className="border-y border-[#f0e5e1] bg-[#fcf8f6]">
-      <div className={`${WIDE_CONTAINER} grid gap-x-14 gap-y-7 py-14 sm:py-[76px] lg:grid-cols-[1fr_1fr] lg:gap-y-4`}>
+      <div className={`${WIDE_CONTAINER} grid gap-x-14 gap-y-7 py-14 sm:py-19 lg:grid-cols-[1fr_1fr] lg:gap-y-4`}>
         <Reveal className="lg:col-start-2">
           <p className={SECTION_LABEL}>Mulai dalam Sebentar</p>
           <h2 id="how-title" className={SECTION_TITLE}>
@@ -75,12 +75,12 @@ export default function HowItWorksSection() {
         <Reveal className="relative grid min-w-0 place-items-center overflow-hidden rounded-[26px] bg-[#f6dfda] px-4 py-6 sm:p-8 lg:col-start-1 lg:row-span-2 lg:row-start-1">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -top-28 -left-28 size-[350px] rounded-full border border-[#e5b8b2] before:absolute before:inset-8 before:rounded-full before:border before:border-[#e5b8b2] after:absolute after:inset-16 after:rounded-full after:border after:border-[#e5b8b2]"
+            className="pointer-events-none absolute -top-28 -left-28 size-87.5 rounded-full border border-[#e5b8b2] before:absolute before:inset-8 before:rounded-full before:border before:border-[#e5b8b2] after:absolute after:inset-16 after:rounded-full after:border after:border-[#e5b8b2]"
           />
 
           <div
             id="alur-preview"
-            className="cs-phone-shell relative w-full max-w-[325px] rounded-[27px] border-[5px] border-[#292023] bg-white p-3 shadow-[0_22px_55px_-27px_#53232885] sm:p-4"
+            className="cs-phone-shell relative w-full max-w-81.25 rounded-[27px] border-[5px] border-[#292023] bg-white p-3 shadow-[0_22px_55px_-27px_#53232885] sm:p-4"
           >
             <div className="mb-3 flex items-center justify-between gap-2">
               <span className="flex items-center gap-2 text-sm font-extrabold">

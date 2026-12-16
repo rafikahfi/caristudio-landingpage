@@ -4,9 +4,7 @@ import { StudioIcon, WIDE_CONTAINER } from "./StudioUiPrimitives";
 export default function HighlightStrip() {
   return (
     <div className="bg-brand text-white">
-      <ul
-        className={`${WIDE_CONTAINER} grid gap-x-4 gap-y-3 py-4 sm:grid-cols-2 lg:flex lg:justify-between lg:py-[18px]`}
-      >
+      <ul className={`${WIDE_CONTAINER} grid gap-x-4 gap-y-3 py-4 sm:grid-cols-2 lg:flex lg:justify-between lg:py-4.5`}>
         {HIGHLIGHT_ITEMS.map(({ icon, text }, index) => (
           <li
             key={text}

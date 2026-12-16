@@ -15,12 +15,12 @@ export default function CtaBannerSection() {
       <Reveal className="relative isolate flex flex-wrap items-center justify-between gap-x-8 gap-y-7 overflow-hidden rounded-[28px] bg-brand p-7 text-white sm:px-11 sm:py-12">
         <DecorativeRings className="-right-32 -bottom-56" />
 
-        <div className="relative max-w-[620px]">
+        <div className="relative max-w-155">
           <p className="text-sm font-extrabold tracking-[0.12em] uppercase">Saatnya Mulai Berkarya</p>
           <h2 id="landing-cta-title" className={SECTION_TITLE}>
             Siap latihan atau rekaman hari ini?
           </h2>
-          <p className="mt-4 max-w-[455px] text-base leading-7">
+          <p className="mt-4 max-w-113.75 text-base leading-7">
             Buka aplikasi CariStudio sekarang dan temukan studio musik yang cocok di sekitarmu.
           </p>
         </div>
@@ -28,7 +28,7 @@ export default function CtaBannerSection() {
         <div className="relative">
           <a
             href={APP_URL}
-            className={`${PILL_BASE} bg-white text-brand hover:bg-[#fff0ee] focus-visible:outline-white sm:min-h-[52px] sm:px-6`}
+            className={`${PILL_BASE} bg-white text-brand hover:bg-[#fff0ee] focus-visible:outline-white sm:min-h-13 sm:px-6`}
           >
             Buka Website CariStudio
             <StudioIcon name="arrow" className={MOTION_ARROW} />
