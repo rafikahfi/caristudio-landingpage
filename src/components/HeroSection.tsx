@@ -53,7 +53,7 @@ export default function HeroSection({ intro }: HeroSectionProps) {
             className={`${DISPLAY_TITLE} mt-5 text-[clamp(2.55rem,6.2vw,4.9rem)] lg:text-[clamp(3rem,5.35vw,4.9rem)] motion-safe:animate-rise`}
           >
             Temukan studio
-            <br className="hidden sm:block" /> musik pas,
+            <br className="hidden sm:block" /> musik yang cocok,
             <br className="hidden sm:block" /> <span className="text-brand">mulai berkarya.</span>
           </h1>
 
